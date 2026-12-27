@@ -1,0 +1,56 @@
+{
+  "attributes" : {
+    "color" : "#9b876e"
+  },
+  "background" : {
+    "color" : "#212121"
+  },
+  "characters" : {
+    "color" : "#458588"
+  },
+  "commands" : {
+    "color" : "#cc241d"
+  },
+  "comments" : {
+    "color" : "#665c54"
+  },
+  "highlight" : {
+    "color" : "#5b990b",
+    "usesSystemSetting" : true
+  },
+  "insertionPoint" : {
+    "color" : "#ffffff",
+    "usesSystemSetting" : true
+  },
+  "invisibles" : {
+    "color" : "#665c54"
+  },
+  "keywords" : {
+    "color" : "#b8bb26"
+  },
+  "lineHighlight" : {
+    "color" : "#171717"
+  },
+  "numbers" : {
+    "color" : "#d3869b"
+  },
+  "selection" : {
+    "color" : "#4d5e33",
+    "usesSystemSetting" : true
+  },
+  "strings" : {
+    "color" : "#b8bb26"
+  },
+  "text" : {
+    "color" : "#a89984"
+  },
+  "types" : {
+    "color" : "#fabd2f"
+  },
+  "values" : {
+    "color" : "#fabd2f"
+  },
+  "variables" : {
+    "color" : "#ebddb2"
+  }
+}
