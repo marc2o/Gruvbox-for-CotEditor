@@ -6,7 +6,7 @@
     "color" : "#212121"
   },
   "characters" : {
-    "color" : "#458588"
+    "color" : "#b8bb26"
   },
   "commands" : {
     "color" : "#cc241d"
@@ -26,7 +26,7 @@
     "color" : "#665c54"
   },
   "keywords" : {
-    "color" : "#b8bb26"
+    "color" : "#458588"
   },
   "lineHighlight" : {
     "color" : "#171717"
